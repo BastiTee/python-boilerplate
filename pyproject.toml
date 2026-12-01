@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14"]
+requires = ["uv_build>=0.13.10,<0.14"]
 build-backend = "uv_build"
 
 [project]
@@ -46,8 +46,8 @@ dev = [
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "pytest-randomly>=5.0.0",
-    "ruff>=0.17.3",
+    "pytest-randomly>=5.1.0",
+    "ruff>=0.17.6",
     "typing-extensions>=4.16.0",
 ]
 
